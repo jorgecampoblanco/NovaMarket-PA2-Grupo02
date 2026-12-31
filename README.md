@@ -1,5 +1,12 @@
 # NovaMarket — PA2 | Programación Avanzada de Base de Datos
 
+## Vista interactiva
+
+Explora las ventas de clientes activos por año y canal. El archivo `demo/data.js` resume los 210 pedidos de `sql/00_esquema_y_datos_base.sql` y `sql/04_s07_datos_prueba.sql`, sin nombres ni documentos. Los importes se guardan en céntimos. Para 2026 y todos los canales, contrasta los clientes 1, 3 y 5 con la [matriz de pruebas](evidencias/MatrizPruebasReporteClientes.md).
+
+Abre [demo/index.html](demo/index.html) desde una copia descargada del repositorio. También puedes ejecutar `python -m http.server 8000` en la raíz y entrar a http://localhost:8000/demo/. Los archivos están incluidos y funcionan sin instalar dependencias. La demostración es independiente de SQL Server y no modifica la base de datos.
+
+
 **ISIL | Grupo 02**  
 **Tecnologías:** Microsoft SQL Server y SQL Server Management Studio (SSMS)
 
@@ -216,4 +223,5 @@ En el reporte final fue especialmente importante contar cada pedido una sola vez
 ## 9. Video de sustentación
 
 **Enlace de YouTube: https://youtu.be/xwFX3iYvLZ8?si=N8JD-i1mM5OFTpGS **
+
 

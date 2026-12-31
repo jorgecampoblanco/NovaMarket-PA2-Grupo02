@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NovaMarket</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div>
+        <strong
+          ><span class="mark"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 20H21M5 16v-5h3v5m3 0V6h3v10m3 0V3h3v13"
+              /></svg></span
+          >NovaMarket</strong
+        ><span class="tag">Demostración local</span>
+      </div>
+    </header>
+    <main>
+      <span class="eyebrow">Análisis comercial　 /　 Pedidos confirmados</span>
+      <h1>Ventas por cliente</h1>
+      <p>
+        Elige un periodo y abre la fila de un cliente para revisar sus pedidos.
+        Los importes usan el precio de venta de cada línea.
+      </p>
+      <div class="panel row">
+        <label
+          >Año<select id="year">
+            <option>2026</option>
+            <option>2025</option>
+          </select></label
+        ><label
+          >Canal<select id="channel">
+            <option value="">Todos los canales</option>
+            <option>WEB</option>
+            <option>TIENDA</option>
+            <option>APP</option>
+            <option>TELEFONO</option>
+          </select></label
+        ><label
+          >Ordenar por<select id="sort">
+            <option>Mayor importe</option>
+            <option>Número de cliente</option>
+          </select></label
+        >
+      </div>
+      <div class="metrics" id="metrics" aria-live="polite"></div>
+      <section class="panel">
+        <h2>Clientes activos</h2>
+        <div id="clients"></div>
+        <p id="excluded" class="hint"></p>
+      </section>
+      <footer>NovaMarket　 /　 Proyecto académico · ISIL</footer>
+    </main>
+  </body>
+</html>
