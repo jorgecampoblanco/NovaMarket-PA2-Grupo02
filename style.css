@@ -409,13 +409,7 @@ details {
 details[open] {
   background: #faf9ff;
 }
-summary b:first-child:before {
-  content: "＋ ";
-  color: var(--brand);
-}
-details[open] summary b:first-child:before {
-  content: "− ";
-}
+
 progress {
   accent-color: var(--brand);
   width: 100%;
@@ -436,5 +430,36 @@ progress {
   }
   summary span {
     text-align: right;
+  }
+}
+
+.icon {
+  display: inline-block;
+  fill: currentColor;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  flex: none;
+  pointer-events: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+summary b:first-child {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+}
+summary .icon {
+  font-size: 13px;
+  color: var(--brand);
+}
+details[open] summary .icon {
+  transform: rotate(90deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  summary .icon {
+    transition: transform 0.16s ease-out;
   }
 }

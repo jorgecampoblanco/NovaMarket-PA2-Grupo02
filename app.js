@@ -41,7 +41,7 @@ function render() {
   $("#clients").innerHTML = groups
     .map(
       (g) =>
-        `<details id="client-${g.id}"><summary><b>Cliente ${g.id}</b><progress aria-label="Importe frente al máximo" value="${g.total}" max="${max}"></progress><span>${g.items.length} pedidos</span><b>${money(g.total)}</b></summary><div class="detail">${
+        `<details id="client-${g.id}"><summary><b><svg class="icon i-ChevronRight" aria-hidden="true" focusable="false"><use href="#fa-ChevronRight"/></svg>Cliente ${g.id}</b><progress aria-label="Importe frente al máximo" value="${g.total}" max="${max}"></progress><span>${g.items.length} pedidos</span><b>${money(g.total)}</b></summary><div class="detail">${
           g.items
             .sort((a, b) => a.date.localeCompare(b.date))
             .map(
